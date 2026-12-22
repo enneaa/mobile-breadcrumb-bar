@@ -1,0 +1,8 @@
+{
+  "pluginName": "移动端桌面风格面包屑",
+  "pluginVersion": "0.6.8",
+  "showBreadcrumbIcons": "显示面包屑图标",
+  "showBreadcrumbIconsDesc": "控制路径项是否显示文档与块图标（无名称的当前项仍保留图标用于识别）。此选项由插件设置直接控制，不跟随思源设置。",
+  "globalBreadcrumb": "全局面包屑",
+  "globalBreadcrumbDesc": "在路径条最前面显示笔记本与父文档。此选项由插件设置直接控制，不跟随思源设置。"
+}

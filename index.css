@@ -1,0 +1,83 @@
+/* 移动端桌面风格面包屑 v0.6.8 —— 与 index.js 配套使用 */
+
+/* 路径条就绪后隐藏移动端原有的「面包屑」按钮（删掉本段即可保留该按钮） */
+.protyle-breadcrumb.sy-bc-ready > button[data-type="mobile-menu"] {
+    display: none;
+}
+
+/* 隐藏「退出聚焦」按钮：聚焦时点击路径末项（当前聚焦块）即可退出聚焦，这个按钮是多余的 */
+.protyle-breadcrumb.sy-bc-ready [data-type="exit-focus"] {
+    display: none !important;
+}
+
+/* 中间路径项保持原生宽度/省略行为；横向溢出时由 JS 最小化滚动，避免首项跳动 */
+
+/* 横向适当紧凑：略减项内边距、文字间距与箭头占位 */
+.protyle-breadcrumb .protyle-breadcrumb__bar .protyle-breadcrumb__item {
+    padding: 0 3px;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .protyle-breadcrumb__text:not(:first-child) {
+    margin-left: 3px;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .protyle-breadcrumb__arrow--interactive {
+    width: 20px;
+    height: 24px;
+    margin: 0 1px;
+    padding: 5px 3px;
+}
+
+/* 移动端没有 hover，给路径项和可交互箭头补触摸反馈（与桌面端 hover 同色） */
+.protyle-breadcrumb .protyle-breadcrumb__bar .protyle-breadcrumb__item:active,
+.protyle-breadcrumb .protyle-breadcrumb__bar .protyle-breadcrumb__arrow--interactive:active {
+    color: var(--b3-theme-on-background);
+    background-color: var(--b3-list-hover);
+}
+
+/* 回退方案（官方菜单节点）用到的样式，尺寸对齐原生 .protyle-breadcrumb__item */
+.protyle-breadcrumb .protyle-breadcrumb__bar .sy-bc-item {
+    box-sizing: inherit;
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    height: 24px;
+    line-height: 24px;
+    margin: 3px 0;
+    padding: 0 3px;
+    border: 0;
+    border-radius: var(--b3-border-radius);
+    background-color: transparent;
+    color: var(--b3-theme-on-surface);
+    font-size: 14px;
+    flex: 0 0 auto;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .sy-bc-item .b3-menu__submenu {
+    display: none;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .b3-menu__label.sy-bc-ellipsis {
+    max-width: 112px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .sy-bc-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+}
+
+.protyle-breadcrumb .protyle-breadcrumb__bar .sy-bc-arrow svg {
+    width: 14px;
+    height: 14px;
+}
+
+/* 构建路径条/跳转时临时隐藏官方全屏路径菜单，避免闪屏 */
+html.sy-bc-syncing #commonMenu,
+html.sy-bc-syncing #commonMenuScrim {
+    display: none !important;
+}

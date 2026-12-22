@@ -1,0 +1,8 @@
+{
+  "pluginName": "Mobile Breadcrumb Bar",
+  "pluginVersion": "0.6.8",
+  "showBreadcrumbIcons": "Show breadcrumb icons",
+  "showBreadcrumbIconsDesc": "Control whether path items show document and block icons (the current item keeps its icon when it has no name). This option is controlled by the plugin settings and does not follow the SiYuan settings.",
+  "globalBreadcrumb": "Global breadcrumb",
+  "globalBreadcrumbDesc": "Show notebook and parent documents before the block path. This option is controlled by the plugin settings and does not follow the SiYuan settings."
+}

@@ -1,0 +1,45 @@
+{
+  "name": "mobile-breadcrumb-bar",
+  "author": "enneaa",
+  "url": "https://github.com/enneaa/mobile-breadcrumb-bar",
+  "version": "0.6.8",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "docker",
+    "android",
+    "ios",
+    "harmony",
+    "all"
+  ],
+  "frontends": [
+    "mobile",
+    "browser-mobile"
+  ],
+  "settingsWindow": true,
+  "displayName": {
+    "default": "Mobile Breadcrumb Bar",
+    "zh_CN": "移动端桌面风格面包屑"
+  },
+  "description": {
+    "default": "Restore the desktop-style single-line breadcrumb path bar in the SiYuan mobile client.",
+    "zh_CN": "在思源移动端恢复桌面端的一行式面包屑路径条。"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "funding": {
+    "custom": []
+  },
+  "keywords": [
+    "breadcrumb",
+    "mobile",
+    "path"
+  ],
+  "i18n": [
+    "zh_CN",
+    "en_US"
+  ]
+}
